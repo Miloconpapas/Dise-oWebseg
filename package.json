@@ -59,7 +59,7 @@
     "parseurl": "^1.3.3",
     "path-to-regexp": "^8.4.2",
     "process-nextick-args": "^2.0.1",
-    "proxy-addr": "^2.0.7",
+    "proxy-addr": "^2.0.8",
     "qs": "^6.14.1",
     "range-parser": "^1.2.1",
     "raw-body": "^2.5.1",
